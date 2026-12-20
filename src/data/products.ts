@@ -1,4 +1,5 @@
 import type { Product } from "@/types/product";
+import { StdioNull } from "node:child_process";
 
 export const products: Product[] = [
   // ==================== BOYS ====================
@@ -76,7 +77,7 @@ export const products: Product[] = [
     name: "طقم أولادي",
     // description: "موديل أولادي",
     category: "boys",
-    price: null,
+    price: 600,
     sizeGroups: [
       {
         name: "المقاسات المتاحة",
@@ -173,7 +174,7 @@ export const products: Product[] = [
     name: "تايير سلوبتة",
     // description: "موديل بناتي",
     category: "girls",
-    price: null,
+    price: 650,
     sizeGroups: [
       {
         name: "المقاسات المتاحة",
@@ -193,7 +194,7 @@ export const products: Product[] = [
     name: "بدلة بناتي",
     // description: "موديل بناتي",
     category: "girls",
-    price: null,
+    price: 720,
     sizeGroups: [
       {
         name: "المقاسات المتاحة",
