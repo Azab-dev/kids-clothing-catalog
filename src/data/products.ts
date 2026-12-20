@@ -81,11 +81,12 @@ export const products: Product[] = [
     sizeGroups: [
       {
         name: "المقاسات المتاحة",
-        sizes: [2, 4, 6],
+        sizes: [ 4, 6, 8, 10],
         images: [
-          { size: 2, image: "/images/products/boys/1100-2.jpeg" },
           { size: 4, image: "/images/products/boys/1100-4.jpeg" },
           { size: 6, image: "/images/products/boys/1100-6.jpeg" },
+          { size: 8, image: "/images/products/boys/1100-8.jpeg" },
+          { size: 10, image: "/images/products/boys/1100-10.jpeg" },
         ],
       },
     ],
@@ -159,11 +160,12 @@ export const products: Product[] = [
     sizeGroups: [
       {
         name: "المقاسات المتاحة",
-        sizes: [6, 8, 10],
+        sizes: [8, 10, 12],
         images: [
-          { size: 6, image: "/images/products/girls/1080-6.jpeg" },
+          
           { size: 8, image: "/images/products/girls/1080-8.jpeg" },
           { size: 10, image: "/images/products/girls/1080-10.jpeg" },
+          { size: 12, image: "/images/products/girls/1080-6.jpeg" },
         ],
       },
     ],
