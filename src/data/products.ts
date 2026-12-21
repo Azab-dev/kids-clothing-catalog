@@ -209,4 +209,23 @@ export const products: Product[] = [
       },
     ],
   },
+  {
+    id: 10,
+    code: 1120,
+    name:  "بدلة بناتي بي بي",
+    // description: "موديل بناتي",
+    category: "girls",
+    price: 600,
+    sizeGroups: [
+      {
+        name: "المقاسات المتاحة",
+        sizes: [1,2, 4],
+        images: [
+          { size: 1, image: "/images/products/girls/1120-1.jpeg" },
+          { size: 2, image: "/images/products/girls/1120-2.jpeg" },
+          { size: 4, image: "/images/products/girls/1120-4.jpeg" },
+        ],
+      },
+    ],
+  },
 ];
