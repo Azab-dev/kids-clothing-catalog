@@ -3,21 +3,23 @@ import { Heart, Shirt } from "lucide-react";
 
 type Brand = {
   name: string;
-  // ضع مسار اللوجو هنا بعد ما ترفعه في public/logos مثل: "/logos/roudy.png"
-  // اتركه null لإظهار المربع الفارغ
   logo: string | null;
 };
 
 const brands: Brand[] = [
-  { name: "رودي كيدز", logo: null },
-  { name: "خاطر كيدز", logo: null },
+  { name: "رودي كيدز", logo: "/images/banners/rodyCard.jpeg" },
+  { name: "خاطر كيدز", logo: "/images/banners/khatterCard.jpeg" },
 ];
 
 function BrandCard({ name, logo }: Brand) {
   return (
     <div className="flex flex-col items-center gap-3">
       {/* مربع اللوجو */}
-      <div className="relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-3xl border-2 border-dashed border-pink-200 bg-white shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-md sm:h-40 sm:w-40">
+       <div
+        className={`relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-3xl bg-white shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-md sm:h-40 sm:w-40 ${
+          logo ? "" : "border-2 border-dashed border-pink-200"
+        }`}
+      >
         {logo ? (
           <Image
             src={logo}
@@ -28,7 +30,6 @@ function BrandCard({ name, logo }: Brand) {
           />
         ) : (
           <Shirt size={36} strokeWidth={1.8} className="text-pink-300" />
-         
         )}
       </div>
 
